@@ -1,35 +1,19 @@
-# Gizlilik Politikası
+# KPSS Tarih Gizlilik Politikasi
 
-**Son Güncelleme:** Ocak 2026
+Bu repo, **KPSS Tarih** uygulamasinin herkese acik gizlilik politikasi sayfasini yayinlamak icin kullanilir.
 
-## Giriş
+## Canli sayfa
 
-Tarih: Hafıza Kartları uygulaması ("Uygulama") olarak gizliliğinize saygı duyuyoruz.
+GitHub Pages etkinlestirildiginde su adres uzerinden erisilebilir:
 
-## Toplanan Veriler
+- `https://unaldevelopment.github.io/kpss_gizlilik_2/privacy-policy.html`
 
-### Toplamadığımız Veriler
-Bu uygulama:
-- Kişisel bilgi toplamaz
-- E-posta adresi istemez
-- Konum bilgisi almaz
-- Üçüncü taraf hizmetlere veri göndermez
-- Reklam göstermez
+Ana yonlendirme adresi:
 
-### Yerel Olarak Depolanan Veriler
-Uygulama yalnızca aşağıdaki verileri cihazınızda yerel olarak depolar:
-- Çalışma ilerlemeniz
-- Deneme sınavı sonuçlarınız
-- Favori tarihleriniz
+- `https://unaldevelopment.github.io/kpss_gizlilik_2/`
 
-Bu veriler yalnızca cihazınızda saklanır ve hiçbir sunucuya gönderilmez.
+## Icerik
 
-## Veri Güvenliği
-
-Tüm verileriniz cihazınızın yerel depolama alanında güvenli bir şekilde saklanır.
-
-## İletişim
-
-Sorularınız için: unaldevelopment@gmail.com
-
-© 2026 Tarih: Hafıza Kartları
+- `privacy-policy.html`: Play Console icin herkese acik gizlilik politikasi
+- `index.html`: ana adresten gizlilik politikasina yonlendirme
+- `.nojekyll`: GitHub Pages uyumlulugu
